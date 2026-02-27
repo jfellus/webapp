@@ -1,0 +1,21 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@700;800&display=swap');
+
+body {
+    background: #f8fafc;
+    font-family: 'Inter', sans-serif;
+}
+
+h1 {
+    font-size: 4.5em;
+    margin: 10vh 20vw;
+    text-align: center;
+    font-weight: 900;
+    letter-spacing: -0.025em;
+    line-height: 1;
+}
+
+.hero.gradient {
+    background: linear-gradient(90deg, #4f46e5, #ec4899);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
