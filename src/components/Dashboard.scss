@@ -1,0 +1,103 @@
+.dashboard {
+    display: flex;
+    height: 100vh;
+    overflow: hidden;
+
+    &>.left-panel {
+        position: relative;
+        width: 250px;
+        background: white;
+        border-right: 1px solid #e4e7ec;
+        padding: 0px 20px;
+        height: 100%;
+        overflow-y: scroll;
+        overflow-x: hidden;
+        scrollbar-width: none;
+        transition: all 0.3s ease;
+
+        .logo {
+            padding-top: 32px;
+            padding-bottom: 28px;
+        }
+
+        button.toggle {
+            border-radius: 8px;
+            height: 32px;
+            width: 32px;
+            position: absolute;
+            top: 16px;
+            right: 16px;
+            font-weight: normal;
+            opacity: 0.6;
+            transition: all 0.3s ease;
+
+            &:hover {
+                opacity: 1;
+            }
+        }
+
+        &.collapsed {
+            padding: 0px 8px;
+            padding-top: 32px;
+            width: 36px;
+
+            .toggle {
+                transform: rotate(180deg);
+                right: 12px;
+            }
+
+            .mainmenu {
+                .separator {
+                    display: none !important;
+                }
+
+                li {
+                    margin: 6px 0px;
+
+                    &.collapsable {
+                        display: none !important;
+                    }
+
+                    >a {
+                        padding: 6px;
+                        justify-content: center;
+
+                        >div {
+                            display: none !important;
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    &>.wrapper {
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        flex: 1;
+
+        >header {
+            min-height: 64px;
+            overflow: hidden;
+            display: flex;
+            background: white;
+            border-bottom: 1px solid #e4e7ec;
+            padding: 0px 16px;
+
+            >.toolbar {
+                justify-self: flex-end;
+            }
+        }
+
+        >main {
+            flex: 1;
+            padding: 24px;
+            overflow: auto;
+
+            background: linear-gradient(90deg, white, hsl(210, 12%, 99%) 60%, white); //, #e4e7ec);
+            // box-shadow: inset 0px -130px 60px #dadde244;
+        }
+    }
+
+}

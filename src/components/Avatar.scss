@@ -1,0 +1,35 @@
+.avatar {
+    display: inline-flex;
+    width: 42px;
+    height: 42px;
+    margin: 8px;
+    border-radius: 50%;
+    align-items: center;
+    justify-content: center;
+
+    img,
+    .initials {
+        width: 100%;
+        height: 100%;
+        border-radius: 50%;
+    }
+
+    .initials {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-family: Outfit, sans-serif;
+        font-weight: 500;
+        font-size: 20px;
+    }
+}
+
+.dropdown .avatar {
+    width: 32px;
+    height: 32px;
+    margin: 0px;
+
+    .initials {
+        font-size: 14px;
+    }
+}
